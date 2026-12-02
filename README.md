@@ -198,3 +198,9 @@ git push -u origin main
 ├── package.json
 └── tsconfig.json
 ```
+
+---
+
+## Deployment
+
+Pushes to `main` automatically build the Astro site + Pagefind search index and deploy to GitHub Pages via `.github/workflows/deploy.yml`.
